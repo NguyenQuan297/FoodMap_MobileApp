@@ -1,8 +1,6 @@
 # Screenshots
 
-This folder holds the screenshots referenced by the main `README.md` at the repo root.
-
-Expected filenames:
+App screenshots referenced from the main [`README.md`](../README.md).
 
 | File | Shows |
 |---|---|
@@ -12,5 +10,3 @@ Expected filenames:
 | `04-profile.png` | Profile tab — avatar, name, stats, change password |
 | `05-drawer.png` | Side drawer with user header and navigation items |
 | `06-settings.png` | Settings screen — theme, preferences, data, account |
-
-Drop the screenshot files here with these exact names so the README image links resolve.

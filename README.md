@@ -8,13 +8,42 @@ The app runs entirely on your device: no backend, no API keys, no billing accoun
 
 ## Screenshots
 
-| Dashboard | Reviews — List | Reviews — Map |
-|---|---|---|
-| ![Dashboard](screenshots/01-dashboard.png) | ![Reviews list](screenshots/02-reviews-list.png) | ![Reviews map](screenshots/03-reviews-map.png) |
-
-| Profile | Drawer | Settings |
-|---|---|---|
-| ![Profile](screenshots/04-profile.png) | ![Drawer](screenshots/05-drawer.png) | ![Settings](screenshots/06-settings.png) |
+<table>
+  <tr>
+    <td align="center" width="33%">
+      <img src="screenshots/01-dashboard.png" alt="Dashboard" /><br/>
+      <b>Dashboard</b><br/>
+      <sub>Time-of-day greeting · 4-stat grid · recent reviews</sub>
+    </td>
+    <td align="center" width="33%">
+      <img src="screenshots/02-reviews-list.png" alt="Reviews list" /><br/>
+      <b>Reviews — List view</b><br/>
+      <sub>Search · date range · 8 category chips · swipe to delete</sub>
+    </td>
+    <td align="center" width="33%">
+      <img src="screenshots/03-reviews-map.png" alt="Reviews map" /><br/>
+      <b>Reviews — Map view</b><br/>
+      <sub>OpenStreetMap tiles · category-colored pins · auto-fit camera</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <img src="screenshots/04-profile.png" alt="Profile" /><br/>
+      <b>Profile</b><br/>
+      <sub>Editable name &amp; avatar · stats · change password</sub>
+    </td>
+    <td align="center">
+      <img src="screenshots/05-drawer.png" alt="Drawer" /><br/>
+      <b>Drawer</b><br/>
+      <sub>User header · navigation · settings · sign out</sub>
+    </td>
+    <td align="center">
+      <img src="screenshots/06-settings.png" alt="Settings" /><br/>
+      <b>Settings</b><br/>
+      <sub>Theme · toggles · JSON export · clear all</sub>
+    </td>
+  </tr>
+</table>
 
 ---
 
@@ -23,12 +52,12 @@ The app runs entirely on your device: no backend, no API keys, no billing accoun
 - **Local sign-up / sign-in** — accounts live on the device, session persists across launches
 - **Full CRUD on reviews** — title, restaurant, 5-star rating, description, address, photo
 - **8 food categories** — Rice, Noodles, Coffee, Hotpot / BBQ, Fast food, Dessert, Street food, Other
-- **Camera and gallery** — capture food photos or pick from existing ones
+- **Camera and gallery** — capture food photos or pick from existing ones; copied into the app's private folder so they persist across cache clears
 - **Filtering** — by category, date range, and free-text search across title / restaurant / description
 - **Stats dashboard** — total reviews, average rating, top category, photo count
-- **Map view** — every review with an address is automatically pinned on an OpenStreetMap map of Vietnam, colored by category
+- **Map view** — every review with an address is automatically pinned on an OpenStreetMap map of Vietnam, colored by category; tap a pin to preview or edit
 - **Profile** — editable display name, avatar, stats, password change
-- **Settings** — Light / Dark / System theme, JSON export, clear-all-data
+- **Settings** — Light / Dark / System theme that flips instantly, JSON export to clipboard, clear-all-data
 - **About** — version, feature list, tech stack, permissions
 
 ---
@@ -116,7 +145,7 @@ ValueListenableBuilder<Box<ReviewModel>>(
 )
 ```
 
-Adding a review fires a box-change event → Dashboard stats, Reviews list, and Map view all refresh on their own. The same pattern drives instant dark-mode switching (the `MaterialApp` itself listens to the settings box).
+Adding a review fires a box-change event → Dashboard stats, Reviews list, and Map view all refresh on their own. The same pattern drives instant dark-mode switching — the `MaterialApp` itself listens to the settings box.
 
 ### Hive schema evolution
 
